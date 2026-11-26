@@ -5,7 +5,6 @@ import { FaPython } from "react-icons/fa";
 function ProjectsPython() {
   return (
     <section
-      id="portfolio"
       className="py-5"
       style={{ backgroundColor: "#3d3e43", color: "#ffffff" }}
     >
@@ -22,17 +21,17 @@ function ProjectsPython() {
               }}
             >
               <Card.Title className="d-flex flex-column">
-                <h5 className="text-gold m-3">
+                <h3 className="h5 text-gold m-3">
                   Proyectos Python
                   <FaPython
                     className="FaPython ms-3 text-gold"
                     size={20}
-                    title="python"
+                    aria-hidden="true"
                   />
-                </h5>
+                </h3>
               </Card.Title>
               <CardBody>
-                <hr class="hr" />
+                <hr className="hr" />
                 <div className="d-flex justify-content-between align-items-center ms-3 me-3 mb-3">
                   <p className="text-muted ms-3">
                     Python con Pandas y OpenPyXl.
@@ -46,7 +45,7 @@ function ProjectsPython() {
                     Código
                   </Button>
                 </div>
-                <hr class="hr" />
+                <hr className="hr" />
                 <div className="d-flex justify-content-between align-items-center ms-3 me-3 mb-3">
                   <p className="text-muted ms-3">Juego de adivinanza.</p>
 
@@ -58,7 +57,7 @@ function ProjectsPython() {
                     Código
                   </Button>
                 </div>
-                <hr class="hr" />
+                <hr className="hr" />
                 <div className="d-flex justify-content-between align-items-center ms-3 me-3 mb-3">
                   <p className="text-muted ms-3">Juego del ahorcado.</p>
 
@@ -70,7 +69,7 @@ function ProjectsPython() {
                     Código
                   </Button>
                 </div>
-                <hr class="hr" />
+                <hr className="hr" />
                 <div className="d-flex justify-content-between align-items-center ms-3 me-3 mb-3">
                   <p className="text-muted ms-3">
                     Agenda de contactos por consola.
@@ -84,7 +83,7 @@ function ProjectsPython() {
                     Código
                   </Button>
                 </div>
-                <hr class="hr" />
+                <hr className="hr" />
                 <div className="d-flex justify-content-between align-items-center ms-3 me-3 mb-3">
                   <p className="text-muted ms-3">
                     API REST con una Base de datos en memoria.

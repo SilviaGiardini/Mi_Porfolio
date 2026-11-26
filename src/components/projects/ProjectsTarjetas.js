@@ -5,10 +5,7 @@ import { SiTypescript } from "react-icons/si";
 
 function ProjectsTarjetas() {
   return (
-    <section
-      id="portfolio"
-      style={{ backgroundColor: "#3d3e43", color: "#ffffff" }}
-    >
+    <section style={{ backgroundColor: "#3d3e43", color: "#ffffff" }}>
       <Container>
         <Row className="g-4 ">
           <Col md={4}>
@@ -20,7 +17,7 @@ function ProjectsTarjetas() {
               }}
             >
               <Card.Body className="d-flex flex-column">
-                <h5 className="text-gold">2024 • Inmobiliaria</h5>
+                <h3 className="h5 text-gold">2024 • Inmobiliaria</h3>
                 <img
                   src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHluZHFjYWVlNXU3cDBsMDl4czEzdzQ3bXI5eG5jbWFzYnZydnczeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/P2oK9QeX4Xa3Ta3YJr/giphy.gif"
                   alt="Demo inmobiliaria"
@@ -76,7 +73,7 @@ function ProjectsTarjetas() {
               }}
             >
               <Card.Body className="d-flex flex-column">
-                <h5 className="text-gold">2025 • Porfolio</h5>
+                <h3 className="h5 text-gold">2025 • Porfolio</h3>
                 <img
                   src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3hmczJhOGc3Nm1ydjM4enpxYjJudHJvOTByMGE1ZzVwcHpmaDRyMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GPUaskedbSxpvKScCI/giphy.gif"
                   alt="Demo porfolio"
@@ -93,7 +90,7 @@ function ProjectsTarjetas() {
                   <FaReact
                     className="bi bi-filetype-js ms-3 text-gold"
                     size={20}
-                    title="JavaScript"
+                    title="React"
                   />
                   <FaHtml5
                     className="bi bi-filetype-html ms-3 text-gold"
@@ -134,7 +131,7 @@ function ProjectsTarjetas() {
               }}
             >
               <Card.Body className="d-flex flex-column">
-                <h5 className="text-gold">2024 • Lista de tareas</h5>
+                <h3 className="h5 text-gold">2024 • Lista de tareas</h3>
                 <img
                   src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHkxcWgxeTJsd3d1ZjNoNjdzN2pmY2tvMHVwOXBpOGIyNGhnbXlieiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/i2ZRUAFhPp1u7VRJjQ/giphy.gif"
                   alt="Demo inmobiliaria"
@@ -151,7 +148,7 @@ function ProjectsTarjetas() {
                   <FaReact
                     className="bi bi-filetype-js ms-3 text-gold"
                     size={20}
-                    title="JavaScript"
+                    title="React"
                   />
                   <FaHtml5
                     className="bi bi-filetype-html ms-3 text-gold"
@@ -192,7 +189,7 @@ function ProjectsTarjetas() {
               }}
             >
               <Card.Body className="d-flex flex-column">
-                <h5 className="text-gold">2023 • Añadir tareas</h5>
+                <h3 className="h5 text-gold">2023 • Añadir tareas</h3>
                 <img
                   src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmx4MGhwczMwZ2VzZDFxZHJweGZpMTd1NmF2d3dzOGhleXR1MHpjcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Eu1tfc02eJx4SrhcF6/giphy.gif"
                   alt="Demo añadir tareas"
@@ -221,13 +218,13 @@ function ProjectsTarjetas() {
                   <FaReact
                     className="bi bi-filetype-js ms-3 text-gold"
                     size={20}
-                    title="JavaScript"
+                    title="React"
                   />
 
                   <SiTypescript
                     className="SiTypescript text-purple ms-3 text-gold"
                     size={20}
-                    title="SiTypescript"
+                    title="TypeScript"
                   />
                 </div>
                 <Button
@@ -256,7 +253,7 @@ function ProjectsTarjetas() {
               }}
             >
               <Card.Body className="d-flex flex-column">
-                <h5 className="text-gold">2022 • Encriptador de Texto</h5>
+                <h3 className="h5 text-gold">2022 • Encriptador de Texto</h3>
                 <img
                   src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGV2OThzY2ZtYndwZzB3aXV0M2Z4MG1rd2dpNW9ncjNodGVnZ3RqdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/OP5enGpYV5njKCO3lu/giphy.gif"
                   alt="Demo del Encriptador de Texto"
@@ -315,7 +312,7 @@ function ProjectsTarjetas() {
               }}
             >
               <Card.Body className="d-flex flex-column">
-                <h5 className="text-gold">2022 • Ahorcado</h5>
+                <h3 className="h5 text-gold">2022 • Ahorcado</h3>
                 <img
                   src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmlwamk3eGdjOTJtNXgwYm15eXE3dm5oOWFibjBscmZ6dHQxcmQ1eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1jI0FuEFYf6EDGlZ3W/giphy.gif"
                   alt="Demo ahorcado"

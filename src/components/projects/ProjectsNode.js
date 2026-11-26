@@ -7,7 +7,6 @@ import { BiLogoTypescript } from "react-icons/bi";
 function ProjectsNode() {
   return (
     <section
-      id="portfolio"
       className="projectsNode"
       style={{ backgroundColor: "#3d3e43", color: "#ffffff" }}
     >
@@ -24,23 +23,35 @@ function ProjectsNode() {
               }}
             >
               <Card.Title className="d-flex flex-column">
-                <h5 className="text-gold m-3">
+                <h3 className="h5 text-gold m-3">
                   Proyectos Node
                   <FaNodeJs
                     className="FaPython ms-3 text-gold"
                     size={20}
-                    title="python"
+                    aria-hidden="true"
                   />
-                </h5>
+                </h3>
               </Card.Title>
               <CardBody>
                 <div className="d-flex justify-content-between align-items-center ms-3 me-3 mb-3">
                   <p className="text-muted ms-3">
                     Sistema de autenticación y API REST de Users. PostgreSQL
                     como base de datos.{" "}
-                    <SiPostgresql className="ms-3 text-gold" size={20} />{" "}
-                    <FaDocker className="ms-3 text-gold" size={20} />
-                    <BiLogoTypescript className="ms-3 text-gold" size={20} />
+                    <SiPostgresql
+                      className="ms-3 text-gold"
+                      size={20}
+                      title="PostgreSQL"
+                    />{" "}
+                    <FaDocker
+                      className="ms-3 text-gold"
+                      size={20}
+                      title="Docker"
+                    />
+                    <BiLogoTypescript
+                      className="ms-3 text-gold"
+                      size={20}
+                      title="TypeScript"
+                    />
                   </p>
 
                   <Button
@@ -67,8 +78,16 @@ function ProjectsNode() {
                 <div className="d-flex justify-content-between align-items-center ms-3 me-3 mb-3">
                   <p className="text-muted ms-3">
                     Api rest utilizando mongo y express, biblioteca.{" "}
-                    <SiMongodb className="ms-3 text-gold" size={20} />{" "}
-                    <FaDocker className="ms-3 text-gold" size={20} />
+                    <SiMongodb
+                      className="ms-3 text-gold"
+                      size={20}
+                      title="MongoDB"
+                    />{" "}
+                    <FaDocker
+                      className="ms-3 text-gold"
+                      size={20}
+                      title="Docker"
+                    />
                   </p>
 
                   <Button
