@@ -1,4 +1,3 @@
-import { Col, Container, Row } from "react-bootstrap";
 import {
   FaBootstrap,
   FaDatabase,
@@ -13,6 +12,8 @@ import {
 import { SiTailwindcss } from "react-icons/si";
 import type { IconType } from "react-icons";
 import { skills, type SkillIcon } from "../data/skills";
+import SectionHeading from "./SectionHeading";
+import "./Skills.css";
 
 const skillIcons: Record<SkillIcon, IconType> = {
   git: FaGit,
@@ -29,26 +30,28 @@ const skillIcons: Record<SkillIcon, IconType> = {
 
 function Skills() {
   return (
-    <section
-      id="skills"
-      className="py-5"
-      style={{ backgroundColor: "#3d3e43", color: "#ffffff" }}
-    >
-      <Container>
-        <h2 className="text-white mb-4">Habilidades</h2>
-        <Row className="justify-content-center gap-3">
-          {skills.map(({ name, icon }) => {
-            const Icon = skillIcons[icon];
+    <section id="skills" className="section">
+      <div className="page">
+        <SectionHeading
+          title="Habilidades"
+          lead="Las tecnologías con las que trabajo y sigo aprendiendo."
+        />
 
-            return (
-              <Col xs={3} md={2} className="text-center skill-box" key={name}>
-                <Icon className="text-gold" size={40} aria-hidden="true" />
-                <p className="text-muted mt-2 mb-0">{name}</p>
-              </Col>
-            );
-          })}
-        </Row>
-      </Container>
+        <div className="skills-card">
+          <div className="skills">
+            {skills.map(({ name, icon }) => {
+              const Icon = skillIcons[icon];
+
+              return (
+                <div className="skill" key={name}>
+                  <Icon size={22} aria-hidden="true" />
+                  <span>{name}</span>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </div>
     </section>
   );
 }

@@ -1,88 +1,164 @@
-html {
-  scroll-behavior: smooth;
+.app-shell {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
+.bg-glow {
+  position: absolute;
+  z-index: 0;
+  border-radius: 50%;
+  filter: blur(120px);
+  pointer-events: none;
+  opacity: 0.55;
 }
 
-body {
-  background-color: #34353a; /* Fondo general oscuro */
-  color: #ffffff;
-  font-family: Arial, sans-serif;
+.bg-glow--violet {
+  top: -160px;
+  right: 40px;
+  width: 720px;
+  height: 520px;
+  background: rgba(139, 92, 246, 0.35);
+}
+
+.bg-glow--pink {
+  top: 760px;
+  left: -220px;
+  width: 560px;
+  height: 460px;
+  background: rgba(232, 121, 249, 0.18);
+}
+
+.bg-glow--bottom {
+  right: -180px;
+  bottom: 120px;
+  width: 620px;
+  height: 420px;
+  background: rgba(139, 92, 246, 0.16);
+}
+
+.page {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 48px, var(--page-width));
+  margin: 0 auto;
+}
+
+.section {
+  padding: 46px 0 0;
+  scroll-margin-top: 100px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-5);
+  margin-bottom: var(--space-5);
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.section-heading p {
+  max-width: 460px;
+  color: var(--muted);
+  font-size: 14px;
   line-height: 1.6;
-  margin: 0;
-  padding: 0;
 }
 
-/* Foco visible para navegar con teclado */
-a:focus-visible,
-button:focus-visible {
-  outline: 3px solid #d4a017;
-  outline-offset: 3px;
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 46px;
+  padding: 0 20px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  transition: transform 0.2s ease, background-color 0.2s ease,
+    border-color 0.2s ease, color 0.2s ease;
 }
 
-.text-gold {
-  color: #d4a017 !important; /* Dorado para títulos y detalles */
+.button:hover {
+  transform: translateY(-1px);
 }
 
-.btn-outline-gold {
-  color: #d4a017;
-  border-color: #d4a017;
-}
-
-.btn-outline-gold:hover {
-  background-color: #d4a017;
+.button--primary {
+  background: linear-gradient(120deg, #6d28d9, #a21caf);
   color: #ffffff;
-  border-color: #d4a017;
+  border: 0;
 }
 
-.btn-gold {
-  background-color: #d4a017;
-  border-color: #d4a017;
-  color: #1f2024;
-  font-weight: 600;
+.button--ghost {
+  border: 1px solid var(--line);
+  color: var(--text);
 }
 
-.btn-gold:hover,
-.btn-gold:focus {
-  background-color: #e6b45e;
-  border-color: #e6b45e;
-  color: #1f2024;
+.button--ghost:hover {
+  border-color: var(--accent);
+  color: var(--accent-soft);
 }
 
-.skill-box {
-  background-color: #4a4b50; /* Color diferente para los cuadraditos de skills */
-  padding: 15px;
-  border-radius: 8px;
-  transition: transform 0.3s, box-shadow 0.3s;
-  border: 1px solid #d4a017;
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
 }
 
-.skill-box:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 5px 15px rgba(212, 160, 23, 0.3);
+.tech-list li {
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.4;
 }
 
-.text-muted {
-  color: #8892b0 !important;
+.site-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  width: min(100% - 48px, var(--page-width));
+  margin: 0 auto;
+  padding: 18px 0 28px;
+  border-top: 1px solid var(--line-soft);
+  color: var(--muted);
+  font-size: 11px;
 }
 
-.card {
-  transition: transform 0.3s, box-shadow 0.3s;
-}
+@media (max-width: 767px) {
+  .page {
+    width: min(100% - 32px, var(--page-width));
+  }
 
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 5px 15px rgba(212, 160, 23, 0.3);
-}
+  .section {
+    padding-top: 36px;
+  }
 
-.social-icons a {
-  transition: color 0.3s;
-}
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
 
-.social-icons a:hover {
-  color: #d4a017 !important;
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .site-footer {
+    width: min(100% - 32px, var(--page-width));
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }

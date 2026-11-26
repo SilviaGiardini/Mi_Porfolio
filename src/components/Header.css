@@ -1,31 +1,121 @@
-.sectionHeader {
-  background-image: linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0.105) 10%,
-      rgba(0, 0, 0, 0.754)
-    ),
-    url(../assets/miFoto.webp);
-  background-position: right;
-  background-size: contain;
-  background-repeat: no-repeat;
-}
-.social-icons{
-  flex-direction: column
+.hero {
+  padding: 24px 0 0;
 }
 
-@media (max-width: 768px) {
-  .sectionHeader {
-    background-image: linear-gradient(
-      to right,
-      rgba(255, 255, 255, 0.105) 10%,
-      rgba(0, 0, 0, 0.754)
-   
-    );
+.hero-card {
+  position: relative;
+  overflow: hidden;
+  padding: 48px;
+  background: linear-gradient(
+    135deg,
+    rgba(34, 27, 44, 0.96),
+    rgba(17, 16, 22, 0.96)
+  );
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.hero-card::before {
+  content: "";
+  position: absolute;
+  top: -160px;
+  right: -80px;
+  width: 540px;
+  height: 540px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(139, 92, 246, 0.28),
+    transparent 68%
+  );
+  pointer-events: none;
+}
+
+.hero__copy {
+  position: relative;
+  z-index: 2;
+  max-width: 860px;
+}
+
+.hero__title {
+  font-size: 68px;
+  line-height: 0.98;
+  letter-spacing: -2.5px;
+}
+
+.hero__role {
+  max-width: 720px;
+  margin-top: 16px;
+  color: var(--text);
+  font-size: 22px;
+  line-height: 1.35;
+}
+
+.hero__line {
+  max-width: 520px;
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.hero__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.14);
+}
+
+.hero__socials {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 6px;
+}
+
+.hero__socials a {
+  display: inline-flex;
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+.hero__socials a:hover {
+  color: var(--accent-soft);
+}
+
+@media (max-width: 767px) {
+  .hero-card {
+    padding: 28px 24px;
   }
-  .containerHeader{
-  flex-direction: column-reverse;
+
+  .hero__title {
+    font-size: 46px;
+    letter-spacing: -1.5px;
   }
-  .social-icons{
-    flex-direction: row;
+
+  .hero__role {
+    font-size: 18px;
+  }
+
+  .hero__line {
+    font-size: 15px;
   }
 }

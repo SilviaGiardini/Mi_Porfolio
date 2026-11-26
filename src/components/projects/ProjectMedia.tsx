@@ -42,7 +42,7 @@ function ProjectMedia({ project }: ProjectMediaProps) {
       <img
         src={project.image}
         alt={project.imageAlt ?? project.title}
-        className="project-image mb-3"
+        className="project-image"
         loading="lazy"
       />
     );
@@ -51,7 +51,7 @@ function ProjectMedia({ project }: ProjectMediaProps) {
   return (
     <video
       ref={videoRef}
-      className="project-image mb-3"
+      className="project-image"
       poster={project.image}
       muted
       loop

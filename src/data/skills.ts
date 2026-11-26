@@ -16,8 +16,7 @@ export type Skill = {
 };
 
 export const skills: Skill[] = [
-  { name: "Git y GitHub", icon: "git" },
-  { name: "SQL y MongoDB", icon: "database" },
+  { name: "React", icon: "react" },
   { name: "JavaScript", icon: "javascript" },
   { name: "HTML y CSS", icon: "html" },
   { name: "Bootstrap", icon: "bootstrap" },
@@ -25,5 +24,6 @@ export const skills: Skill[] = [
   { name: "Node.js", icon: "node" },
   { name: "Python", icon: "python" },
   { name: "Java", icon: "java" },
-  { name: "React", icon: "react" },
+  { name: "SQL y MongoDB", icon: "database" },
+  { name: "Git y GitHub", icon: "git" },
 ];

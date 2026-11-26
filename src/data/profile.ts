@@ -9,15 +9,13 @@ export const profile = {
   },
   hero: {
     title: "Silvia Giardini",
-    subtitle: "Desarrollo web en formación · React · JavaScript",
-    description:
-      "Docente y estudiante de la Tecnicatura en Programación (UTN). Construyo interfaces con React y resuelvo problemas con código.",
-    primaryCta: { label: "Ver proyectos", href: "#portfolio" },
+    subtitle: "Frontend Developer | JavaScript | React | HTML | CSS",
+    description: "Finalizando la Tecnicatura universitaria en programación.",
+    primaryCta: { label: "Ver proyectos", href: "#projects" },
     secondaryCta: { label: "Contactame", href: "#contact" },
   },
   about: [
-    "Soy docente y estudiante de la Tecnicatura en Programación (UTN). Vengo de enseñar, planificar y acompañar personas; hoy aplico esa misma lógica a construir interfaces y resolver problemas con código.",
-    "Trabajo con HTML, CSS, JavaScript, React y Bootstrap. También tengo base en Python, APIs REST, SQL y MongoDB, y uso Git para versionar mis proyectos.",
-    "Busco mis primeras oportunidades en desarrollo web, con ganas de aprender, aportar y seguir construyendo.",
+    "Trabajo con React, TypeScript, Python y APIs REST.",
+    "Estudiante de la Tecnicatura Universitaria en Programación (UTN) en plena transición hacia el mundo del desarrollo de software. Con experiencia previa como docente de nivel inicial, hoy estoy enfocada al 100% en programar, sumar herramientas técnicas y participar en proyectos reales.",
   ],
 };

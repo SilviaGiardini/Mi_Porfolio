@@ -56,12 +56,12 @@ export const projects: Project[] = [
     year: "2025",
     title: "Portfolio",
     description:
-      "Portfolio personal construido con React y Bootstrap. Reúne presentación, habilidades, proyectos y contacto.",
-    tech: ["React", "HTML", "Bootstrap"],
+      "Portfolio personal construido con React, Vite y TypeScript. Reúne presentación, habilidades, proyectos y contacto.",
+    tech: ["React", "TypeScript", "Vite"],
     image: portfolioPoster,
+    imageAlt: "Demo del portfolio",
     videoMp4: portfolioMp4,
     videoWebm: portfolioWebm,
-    imageAlt: "Demo del portfolio",
     demo: "https://porfolio-silviag.netlify.app/",
     code: "https://github.com/SilviaGiardini/Mi_Porfolio",
   },
@@ -198,6 +198,8 @@ export const projects: Project[] = [
     code: "https://github.com/SilviaGiardini/proyecto-node-crud/tree/main",
   },
 ];
+
+projects.sort((a, b) => Number(b.year) - Number(a.year));
 
 export const featuredProjects = projects.filter(
   (project) => project.category === "web"
