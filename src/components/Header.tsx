@@ -1,6 +1,5 @@
 import { Button, Container } from "react-bootstrap";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { profile } from "../data/profile";
 import "../components/Header.css";
 
@@ -16,7 +15,7 @@ function Header() {
             className="text-white"
             aria-label="LinkedIn de Silvia Giardini"
           >
-            <FontAwesomeIcon icon={faLinkedin} size="lg" aria-hidden="true" />
+            <FaLinkedin size={24} aria-hidden="true" />
           </a>
           <a
             href={profile.links.github}
@@ -25,7 +24,7 @@ function Header() {
             className="text-white"
             aria-label="GitHub de Silvia Giardini"
           >
-            <FontAwesomeIcon icon={faGithub} size="lg" aria-hidden="true" />
+            <FaGithub size={24} aria-hidden="true" />
           </a>
         </div>
 

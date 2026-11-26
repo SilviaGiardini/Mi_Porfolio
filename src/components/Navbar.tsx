@@ -1,5 +1,4 @@
 import { Navbar as BootstrapNavbar, Nav, Container } from "react-bootstrap";
-import logo from "../assets/favicon.ico";
 import "./NavBar.css";
 
 function Navbar() {
@@ -11,7 +10,7 @@ function Navbar() {
           className="text-white"
           style={{ fontSize: "1.5rem" }}
         >
-          <img src={logo} className="logo" alt="Logo de Silvia Giardini" />
+          <img src="/favicon.ico" className="logo" alt="Logo de Silvia Giardini" />
           Portfolio
         </BootstrapNavbar.Brand>
         <BootstrapNavbar.Toggle aria-controls="responsive-navbar-nav" />
