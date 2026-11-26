@@ -19,7 +19,7 @@ function Skills() {
       style={{ backgroundColor: "#3d3e43", color: "#ffffff" }}
     >
       <Container>
-        <h2 className="text-white mb-4">My Skills</h2>
+        <h2 className="text-white mb-4">Habilidades</h2>
         <Row className="justify-content-center gap-3">
           <Col xs={3} md={2} className="text-center skill-box">
             <FaGit className="text-gold" size={40} />

@@ -34,14 +34,14 @@ function Header() {
             Silvia Giardini
           </h1>
           <p className="text-muted" style={{ fontSize: "1.2rem" }}>
-             Frontend Developer | JavaScript | React | HTML | Css 
+            Frontend Developer | JavaScript | React | HTML | CSS
           </p>
           <p className="text-muted" style={{ fontSize: "1.2rem" }}>
             Estudiante de la Tecnicatura universitaria en programación.
           </p>
 
           <Button variant="outline-gold" href="#contact" className="mt-3">
-            Contact Me
+            Contactame
           </Button>
         </div>
       </Container>

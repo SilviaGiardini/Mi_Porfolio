@@ -19,7 +19,7 @@ function Contact() {
           className="text-white mb-4 text-center"
           style={{ fontSize: "1.20rem" }}
         >
-          Contácteme
+          Contactame
         </h2>
         <ul className="contact-list d-flex justify-content-center align-items-center flex-wrap gap-4 mb-4">
           <li className="contact-item">

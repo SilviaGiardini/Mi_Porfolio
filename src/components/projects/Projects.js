@@ -12,7 +12,7 @@ function Projects() {
     >
       <Container>
         <Row>
-          <h2 className="text-white py-5">Projects</h2>
+          <h2 className="text-white py-5">Proyectos</h2>
           <Col>
             <ProjectsTarjetas />
             <ProjectsPython />

@@ -2,6 +2,8 @@ import React from "react";
 import { Container } from "react-bootstrap";
 
 function Footer() {
+  const currentYear = new Date().getFullYear();
+
   return (
     <footer
       className="py-3"
@@ -12,7 +14,7 @@ function Footer() {
       }}
     >
       <Container>
-        <p> 2025 - Silvia Giardini</p>
+        <p className="mb-0">© {currentYear} Silvia Giardini</p>
       </Container>
     </footer>
   );

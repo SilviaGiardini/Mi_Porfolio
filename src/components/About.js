@@ -9,7 +9,7 @@ function About() {
       style={{ backgroundColor: "#3d3e43", color: "#ffffff" }}
     >
       <Container>
-        <h2 className="text-white mb-4">Sobre mi</h2>
+        <h2 className="text-white mb-4">Sobre mí</h2>
         <p className="text-muted">
           Me llamo Silvia, sin experiencia laboral en el área tecnológica. Tengo
           conocimientos en programación web, incluyendo HTML, CSS, JavaScript,
