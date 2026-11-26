@@ -1,5 +1,6 @@
 import { Button, Card } from "react-bootstrap";
 import type { Project } from "../../data/projects";
+import ProjectMedia from "./ProjectMedia";
 
 type ProjectCardProps = {
   project: Project;
@@ -13,14 +14,7 @@ function ProjectCard({ project }: ProjectCardProps) {
           {project.year} • {project.title}
         </h3>
 
-        {project.image && (
-          <img
-            src={project.image}
-            alt={project.imageAlt ?? project.title}
-            className="project-image mb-3"
-            loading="lazy"
-          />
-        )}
+        <ProjectMedia project={project} />
 
         <p className="text-muted mb-3">{project.description}</p>
 

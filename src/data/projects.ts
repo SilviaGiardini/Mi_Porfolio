@@ -1,3 +1,22 @@
+import inmobiliariaMp4 from "../assets/projects/inmobiliaria.mp4";
+import inmobiliariaWebm from "../assets/projects/inmobiliaria.webm";
+import inmobiliariaPoster from "../assets/projects/inmobiliaria.webp";
+import portfolioMp4 from "../assets/projects/portfolio.mp4";
+import portfolioWebm from "../assets/projects/portfolio.webm";
+import portfolioPoster from "../assets/projects/portfolio.webp";
+import listaTareasMp4 from "../assets/projects/lista-tareas.mp4";
+import listaTareasWebm from "../assets/projects/lista-tareas.webm";
+import listaTareasPoster from "../assets/projects/lista-tareas.webp";
+import agregarTareasMp4 from "../assets/projects/agregar-tareas.mp4";
+import agregarTareasWebm from "../assets/projects/agregar-tareas.webm";
+import agregarTareasPoster from "../assets/projects/agregar-tareas.webp";
+import encriptadorMp4 from "../assets/projects/encriptador.mp4";
+import encriptadorWebm from "../assets/projects/encriptador.webm";
+import encriptadorPoster from "../assets/projects/encriptador.webp";
+import ahorcadoWebMp4 from "../assets/projects/ahorcado-web.mp4";
+import ahorcadoWebWebm from "../assets/projects/ahorcado-web.webm";
+import ahorcadoWebPoster from "../assets/projects/ahorcado-web.webp";
+
 export type ProjectCategory = "web" | "python" | "node";
 
 export type Project = {
@@ -9,6 +28,8 @@ export type Project = {
   tech: string[];
   image?: string;
   imageAlt?: string;
+  videoMp4?: string;
+  videoWebm?: string;
   demo?: string;
   code?: string;
 };
@@ -22,8 +43,9 @@ export const projects: Project[] = [
     description:
       "Sitio web responsive para una inmobiliaria, con presentación de propiedades y navegación adaptada a mobile.",
     tech: ["HTML", "JavaScript", "Bootstrap"],
-    image:
-      "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHluZHFjYWVlNXU3cDBsMDl4czEzdzQ3bXI5eG5jbWFzYnZydnczeSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/P2oK9QeX4Xa3Ta3YJr/giphy.gif",
+    image: inmobiliariaPoster,
+    videoMp4: inmobiliariaMp4,
+    videoWebm: inmobiliariaWebm,
     imageAlt: "Demo del sitio de la inmobiliaria",
     demo: "https://inmoflex.netlify.app/",
     code: "https://github.com/SilviaGiardini/inmobiliaria/tree/main",
@@ -36,8 +58,9 @@ export const projects: Project[] = [
     description:
       "Portfolio personal construido con React y Bootstrap. Reúne presentación, habilidades, proyectos y contacto.",
     tech: ["React", "HTML", "Bootstrap"],
-    image:
-      "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3hmczJhOGc3Nm1ydjM4enpxYjJudHJvOTByMGE1ZzVwcHpmaDRyMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GPUaskedbSxpvKScCI/giphy.gif",
+    image: portfolioPoster,
+    videoMp4: portfolioMp4,
+    videoWebm: portfolioWebm,
     imageAlt: "Demo del portfolio",
     demo: "https://porfolio-silviag.netlify.app/",
     code: "https://github.com/SilviaGiardini/Mi_Porfolio",
@@ -50,8 +73,9 @@ export const projects: Project[] = [
     description:
       "Aplicación para gestionar tareas, construida con React y TypeScript.",
     tech: ["React", "TypeScript", "Bootstrap"],
-    image:
-      "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHkxcWgxeTJsd3d1ZjNoNjdzN2pmY2tvMHVwOXBpOGIyNGhnbXlieiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/i2ZRUAFhPp1u7VRJjQ/giphy.gif",
+    image: listaTareasPoster,
+    videoMp4: listaTareasMp4,
+    videoWebm: listaTareasWebm,
     imageAlt: "Demo de la lista de tareas",
     demo: "https://task-list-react-ts-simple.netlify.app/",
     code: "https://github.com/SilviaGiardini/TaskList-react-ts-simple",
@@ -64,8 +88,9 @@ export const projects: Project[] = [
     description:
       "Aplicación web responsive para agregar tareas y organizar pendientes.",
     tech: ["React", "TypeScript", "Bootstrap"],
-    image:
-      "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmx4MGhwczMwZ2VzZDFxZHJweGZpMTd1NmF2d3dzOGhleXR1MHpjcyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Eu1tfc02eJx4SrhcF6/giphy.gif",
+    image: agregarTareasPoster,
+    videoMp4: agregarTareasMp4,
+    videoWebm: agregarTareasWebm,
     imageAlt: "Demo de la aplicación para agregar tareas",
     demo: "https://addtask-react.netlify.app/",
     code: "https://github.com/SilviaGiardini/TaskApp-ArgPrograma",
@@ -78,8 +103,9 @@ export const projects: Project[] = [
     description:
       "Aplicación web responsive para encriptar y desencriptar mensajes.",
     tech: ["HTML", "JavaScript", "Bootstrap"],
-    image:
-      "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeGV2OThzY2ZtYndwZzB3aXV0M2Z4MG1rd2dpNW9ncjNodGVnZ3RqdyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/OP5enGpYV5njKCO3lu/giphy.gif",
+    image: encriptadorPoster,
+    videoMp4: encriptadorMp4,
+    videoWebm: encriptadorWebm,
     imageAlt: "Demo del encriptador de texto",
     demo: "https://silviagiardini.github.io/encriptador/",
     code: "https://github.com/SilviaGiardini/encriptador",
@@ -91,8 +117,9 @@ export const projects: Project[] = [
     title: "Ahorcado",
     description: "Juego del ahorcado con JavaScript.",
     tech: ["HTML", "JavaScript", "Bootstrap"],
-    image:
-      "https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmlwamk3eGdjOTJtNXgwYm15eXE3dm5oOWFibjBscmZ6dHQxcmQ1eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1jI0FuEFYf6EDGlZ3W/giphy.gif",
+    image: ahorcadoWebPoster,
+    videoMp4: ahorcadoWebMp4,
+    videoWebm: ahorcadoWebWebm,
     imageAlt: "Demo del juego del ahorcado",
     demo: "https://silviagiardini.github.io/ahorcado/",
     code: "https://github.com/SilviaGiardini/ahorcado",
