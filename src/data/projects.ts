@@ -1,4 +1,19 @@
-export const projects = [
+export type ProjectCategory = "web" | "python" | "node";
+
+export type Project = {
+  id: string;
+  category: ProjectCategory;
+  year: string;
+  title: string;
+  description: string;
+  tech: string[];
+  image?: string;
+  imageAlt?: string;
+  demo?: string;
+  code?: string;
+};
+
+export const projects: Project[] = [
   {
     id: "inmobiliaria",
     category: "web",

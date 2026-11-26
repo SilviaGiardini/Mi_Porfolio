@@ -1,7 +1,11 @@
-import React from "react";
 import { Button, Card } from "react-bootstrap";
+import type { Project } from "../../data/projects";
 
-function ProjectCard({ project }) {
+type ProjectCardProps = {
+  project: Project;
+};
+
+function ProjectCard({ project }: ProjectCardProps) {
   return (
     <Card className="project-card h-100">
       <Card.Body className="d-flex flex-column">
@@ -12,7 +16,7 @@ function ProjectCard({ project }) {
         {project.image && (
           <img
             src={project.image}
-            alt={project.imageAlt}
+            alt={project.imageAlt ?? project.title}
             className="project-image mb-3"
             loading="lazy"
           />

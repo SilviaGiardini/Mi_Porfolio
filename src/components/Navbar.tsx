@@ -1,4 +1,3 @@
-import React from "react";
 import { Navbar as BootstrapNavbar, Nav, Container } from "react-bootstrap";
 import logo from "../assets/favicon.ico";
 import "./NavBar.css";

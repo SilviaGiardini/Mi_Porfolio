@@ -1,5 +1,4 @@
-import React from "react";
-import { Container, Row, Col } from "react-bootstrap";
+import { Col, Container, Row } from "react-bootstrap";
 import {
   FaBootstrap,
   FaDatabase,
@@ -12,9 +11,10 @@ import {
   FaReact,
 } from "react-icons/fa";
 import { SiTailwindcss } from "react-icons/si";
-import { skills } from "../data/skills";
+import type { IconType } from "react-icons";
+import { skills, type SkillIcon } from "../data/skills";
 
-const skillIcons = {
+const skillIcons: Record<SkillIcon, IconType> = {
   git: FaGit,
   database: FaDatabase,
   javascript: FaJs,

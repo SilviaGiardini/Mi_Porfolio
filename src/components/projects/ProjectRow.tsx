@@ -1,7 +1,11 @@
-import React from "react";
 import { Button } from "react-bootstrap";
+import type { Project } from "../../data/projects";
 
-function ProjectRow({ project }) {
+type ProjectRowProps = {
+  project: Project;
+};
+
+function ProjectRow({ project }: ProjectRowProps) {
   return (
     <div className="d-flex flex-column flex-sm-row justify-content-between gap-3">
       <div>
