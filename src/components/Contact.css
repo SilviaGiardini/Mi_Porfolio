@@ -10,9 +10,10 @@
   font-size: 1rem; /* Tamaño de texto más pequeño */
 }
 
-.contact-item i {
+.contact-item svg {
   font-size: 1.2rem; /* Íconos más pequeños */
-  color: #ffd700; /* Dorado para destacar los íconos */
+  color: #d4a017; /* Mismo dorado que el resto del sitio */
+  flex-shrink: 0;
 }
 
 .contact-item a,
@@ -22,11 +23,7 @@
 }
 
 .contact-item a:hover {
-  color: #ffd700; /* Dorado al pasar el mouse */
-}
-
-.text-gold {
-  color: #ffd700; /* Dorado */
+  color: #d4a017; /* Dorado al pasar el mouse */
 }
 
 @media (max-width: 767px) {
@@ -39,7 +36,7 @@
     font-size: 0.9rem;
   }
 
-  .contact-item i {
+  .contact-item svg {
     font-size: 1rem;
   }
 }
