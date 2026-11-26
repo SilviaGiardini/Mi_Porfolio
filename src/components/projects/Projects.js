@@ -1,8 +1,13 @@
 import React from "react";
-import { Container, Row, Col } from "react-bootstrap";
-import ProjectsPython from "../projects/ProjectsPython.js";
-import ProjectsNode from "../projects/ProjectsNode.js";
-import ProjectsTarjetas from "../projects/ProjectsTarjetas";
+import { Col, Container, Row } from "react-bootstrap";
+import {
+  featuredProjects,
+  nodeProjects,
+  pythonProjects,
+} from "../../data/projects";
+import ProjectCard from "./ProjectCard";
+import ProjectGroup from "./ProjectGroup";
+import "./Projects.css";
 
 function Projects() {
   return (
@@ -10,15 +15,24 @@ function Projects() {
       id="portfolio"
       style={{ backgroundColor: "#3d3e43", color: "#ffffff" }}
     >
-      <Container>
-        <Row>
-          <h2 className="text-white py-5">Proyectos</h2>
-          <Col>
-            <ProjectsTarjetas />
-            <ProjectsPython />
-            <ProjectsNode />
-          </Col>
+      <Container className="py-5">
+        <h2 className="text-white mb-4">Proyectos</h2>
+
+        <Row className="g-4">
+          {featuredProjects.map((project) => (
+            <Col md={6} lg={4} key={project.id}>
+              <ProjectCard project={project} />
+            </Col>
+          ))}
         </Row>
+
+        <div className="mt-4">
+          <ProjectGroup title="Proyectos Python" projects={pythonProjects} />
+        </div>
+
+        <div className="mt-4">
+          <ProjectGroup title="Proyectos Node" projects={nodeProjects} />
+        </div>
       </Container>
     </section>
   );
