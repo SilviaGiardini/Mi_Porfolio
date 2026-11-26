@@ -12,14 +12,16 @@ function App() {
   return (
     <div className="App container-xl">
       <Navbar />
-      <Header />
-      <About />
-      <hr />
-      <Skills />
-      <hr />
-      <Projects />
-      <hr />
-      <Contact />
+      <main>
+        <Header />
+        <About />
+        <hr />
+        <Skills />
+        <hr />
+        <Projects />
+        <hr />
+        <Contact />
+      </main>
       <hr />
       <Footer />
     </div>

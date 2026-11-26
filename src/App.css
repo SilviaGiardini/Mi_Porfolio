@@ -7,6 +7,13 @@ body {
   padding: 0;
 }
 
+/* Foco visible para navegar con teclado */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #d4a017;
+  outline-offset: 3px;
+}
+
 .text-gold {
   color: #d4a017 !important; /* Dorado para títulos y detalles */
 }
