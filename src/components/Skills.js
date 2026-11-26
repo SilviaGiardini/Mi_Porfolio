@@ -1,15 +1,27 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import {
-  FaPython,
-  FaGit,
-  FaDatabase,
-  FaJs,
-  FaHtml5,
   FaBootstrap,
+  FaDatabase,
+  FaGit,
+  FaHtml5,
+  FaJs,
   FaNodeJs,
+  FaPython,
   FaReact,
 } from "react-icons/fa";
+import { skills } from "../data/skills";
+
+const skillIcons = {
+  git: FaGit,
+  database: FaDatabase,
+  javascript: FaJs,
+  html: FaHtml5,
+  bootstrap: FaBootstrap,
+  node: FaNodeJs,
+  python: FaPython,
+  react: FaReact,
+};
 
 function Skills() {
   return (
@@ -21,38 +33,16 @@ function Skills() {
       <Container>
         <h2 className="text-white mb-4">Habilidades</h2>
         <Row className="justify-content-center gap-3">
-          <Col xs={3} md={2} className="text-center skill-box">
-            <FaGit className="text-gold" size={40} />
-            <p className="text-muted mt-2">Git Source Control</p>
-          </Col>
-          <Col xs={3} md={2} className="text-center skill-box">
-            <FaDatabase className="text-gold" size={40} />
-            <p className="text-muted mt-2">MongoDB - Sql</p>
-          </Col>
-          <Col xs={3} md={2} className="text-center skill-box">
-            <FaJs className="text-gold" size={40} />
-            <p className="text-muted mt-2">JavaScript</p>
-          </Col>
-          <Col xs={3} md={2} className="text-center skill-box">
-            <FaHtml5 className="text-gold" size={40} />
-            <p className="text-muted mt-2">HTML & CSS</p>
-          </Col>
-          <Col xs={3} md={2} className="text-center skill-box">
-            <FaBootstrap className="text-gold" size={40} />
-            <p className="text-muted mt-2">Bootstrap</p>
-          </Col>
-          <Col xs={3} md={2} className="text-center skill-box">
-            <FaNodeJs className="text-gold" size={40} />
-            <p className="text-muted mt-2">NodeJs</p>
-          </Col>
-          <Col xs={3} md={2} className="text-center skill-box">
-            <FaPython className="text-gold" size={40} />
-            <p className="text-muted mt-2">Python</p>
-          </Col>
-          <Col xs={3} md={2} className="text-center skill-box">
-            <FaReact className="text-gold" size={40} />
-            <p className="text-muted mt-2">ReactJS</p>
-          </Col>
+          {skills.map(({ name, icon }) => {
+            const Icon = skillIcons[icon];
+
+            return (
+              <Col xs={3} md={2} className="text-center skill-box" key={name}>
+                <Icon className="text-gold" size={40} aria-hidden="true" />
+                <p className="text-muted mt-2 mb-0">{name}</p>
+              </Col>
+            );
+          })}
         </Row>
       </Container>
     </section>

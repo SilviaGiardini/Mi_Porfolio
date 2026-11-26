@@ -1,6 +1,12 @@
 import React from "react";
 import { Container } from "react-bootstrap";
-import { FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
+import {
+  FaEnvelope,
+  FaGithub,
+  FaLinkedin,
+  FaMapMarkerAlt,
+} from "react-icons/fa";
+import { profile } from "../data/profile";
 import "./Contact.css";
 
 function Contact() {
@@ -23,17 +29,39 @@ function Contact() {
         </h2>
         <ul className="contact-list d-flex justify-content-center align-items-center flex-wrap gap-4 mb-4">
           <li className="contact-item">
-            <FaEnvelope className="me-2" />
+            <FaEnvelope className="me-2" aria-hidden="true" />
             <a
-              href="mailto:silviam.giardini@gmail.com"
+              href={`mailto:${profile.email}`}
               className="text-white text-decoration-none"
             >
-              silviam.giardini@gmail.com
+              {profile.email}
             </a>
           </li>
           <li className="contact-item">
-            <FaMapMarkerAlt className="me-2" />
-            <span>San Rafael, Mendoza, Argentina</span>
+            <FaMapMarkerAlt className="me-2" aria-hidden="true" />
+            <span>{profile.location}</span>
+          </li>
+          <li className="contact-item">
+            <FaGithub className="me-2" aria-hidden="true" />
+            <a
+              href={profile.links.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white text-decoration-none"
+            >
+              GitHub
+            </a>
+          </li>
+          <li className="contact-item">
+            <FaLinkedin className="me-2" aria-hidden="true" />
+            <a
+              href={profile.links.linkedin}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-white text-decoration-none"
+            >
+              LinkedIn
+            </a>
           </li>
         </ul>
       </Container>
