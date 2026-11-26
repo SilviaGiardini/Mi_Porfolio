@@ -5,11 +5,13 @@ import {
   FaDatabase,
   FaGit,
   FaHtml5,
+  FaJava,
   FaJs,
   FaNodeJs,
   FaPython,
   FaReact,
 } from "react-icons/fa";
+import { SiTailwindcss } from "react-icons/si";
 import { skills } from "../data/skills";
 
 const skillIcons = {
@@ -18,8 +20,10 @@ const skillIcons = {
   javascript: FaJs,
   html: FaHtml5,
   bootstrap: FaBootstrap,
+  tailwind: SiTailwindcss,
   node: FaNodeJs,
   python: FaPython,
+  java: FaJava,
   react: FaReact,
 };
 
