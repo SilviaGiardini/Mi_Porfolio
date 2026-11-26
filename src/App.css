@@ -39,6 +39,20 @@ button:focus-visible {
   border-color: #d4a017;
 }
 
+.btn-gold {
+  background-color: #d4a017;
+  border-color: #d4a017;
+  color: #1f2024;
+  font-weight: 600;
+}
+
+.btn-gold:hover,
+.btn-gold:focus {
+  background-color: #e6b45e;
+  border-color: #e6b45e;
+  color: #1f2024;
+}
+
 .skill-box {
   background-color: #4a4b50; /* Color diferente para los cuadraditos de skills */
   padding: 15px;
@@ -58,11 +72,6 @@ button:focus-visible {
 
 .card {
   transition: transform 0.3s, box-shadow 0.3s;
-}
-
-/* Las capturas tienen proporciones distintas: recortamos en vez de aplastarlas */
-.card-img-top {
-  object-fit: cover;
 }
 
 .card:hover {
