@@ -45,7 +45,7 @@ function ProjectsNode() {
 
                   <Button
                     variant="outline-gold"
-                    href="https://github.com/Deekyare/proyecto-node" target="_blank"
+                    href="https://github.com/SilviaGiardini/proyecto-node" target="_blank" rel="noopener noreferrer"
                     className="ms-3 "
                   >
                     Código
@@ -57,7 +57,7 @@ function ProjectsNode() {
 
                   <Button
                     variant="outline-gold"
-                    href="https://github.com/Deekyare/api-rest-inmobiliaria/tree/main" target="_blank"
+                    href="https://github.com/SilviaGiardini/api-rest-inmobiliaria/tree/main" target="_blank" rel="noopener noreferrer"
                     className="ms-3 "
                   >
                     Código
@@ -73,7 +73,7 @@ function ProjectsNode() {
 
                   <Button
                     variant="outline-gold"
-                    href="https://github.com/Deekyare/proyecto-node-crud/tree/main" target="_blank"
+                    href="https://github.com/SilviaGiardini/proyecto-node-crud/tree/main" target="_blank" rel="noopener noreferrer"
                     className="ms-3 "
                   >
                     Código

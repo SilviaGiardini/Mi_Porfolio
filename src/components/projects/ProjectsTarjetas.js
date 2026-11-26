@@ -52,14 +52,14 @@ function ProjectsTarjetas() {
                 </div>
                 <Button
                   variant="outline-gold"
-                  href="https://inmoflex.netlify.app/" target="_blank"
+                  href="https://inmoflex.netlify.app/" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Demo
                 </Button>
                 <Button
                   variant="outline-gold"
-                  href="https://github.com/Deekyare/inmobiliaria/tree/main" target="_blank"
+                  href="https://github.com/SilviaGiardini/inmobiliaria/tree/main" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Código
@@ -109,14 +109,14 @@ function ProjectsTarjetas() {
                 </div>
                 <Button
                   variant="outline-gold"
-                  href="https://porfolio-silviag.netlify.app/" target="_blank"
+                  href="https://porfolio-silviag.netlify.app/" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Demo
                 </Button>
                 <Button
                   variant="outline-gold"
-                  href="https://github.com/Deekyare/Mi_Porfolio" target="_blank"
+                  href="https://github.com/SilviaGiardini/Mi_Porfolio" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Código
@@ -167,14 +167,14 @@ function ProjectsTarjetas() {
                 </div>
                 <Button
                   variant="outline-gold"
-                  href="https://task-list-react-ts-simple.netlify.app/" target="_blank"
+                  href="https://task-list-react-ts-simple.netlify.app/" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Demo
                 </Button>
                 <Button
                   variant="outline-gold"
-                  href="https://github.com/Deekyare/TaskList-react-ts-simple" target="_blank"
+                  href="https://github.com/SilviaGiardini/TaskList-react-ts-simple" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Código
@@ -232,14 +232,14 @@ function ProjectsTarjetas() {
                 </div>
                 <Button
                   variant="outline-gold"
-                  href="https://addtask-react.netlify.app/" target="_blank"
+                  href="https://addtask-react.netlify.app/" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Demo
                 </Button>
                 <Button
                   variant="outline-gold"
-                  href="https://github.com/Deekyare/TaskApp-ArgPrograma" target="_blank"
+                  href="https://github.com/SilviaGiardini/TaskApp-ArgPrograma" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Código
@@ -291,14 +291,14 @@ function ProjectsTarjetas() {
                 </div>
                 <Button
                   variant="outline-gold"
-                  href="https://deekyare.github.io/encriptador/" target="_blank"
+                  href="https://silviagiardini.github.io/encriptador/" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Demo
                 </Button>
                 <Button
                   variant="outline-gold"
-                  href="https://github.com/Deekyare/encriptador" target="_blank"
+                  href="https://github.com/SilviaGiardini/encriptador" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Código
@@ -347,14 +347,14 @@ function ProjectsTarjetas() {
                 </div>
                 <Button
                   variant="outline-gold"
-                  href="https://deekyare.github.io/ahorcado/" target="_blank"
+                  href="https://silviagiardini.github.io/ahorcado/" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Demo
                 </Button>
                 <Button
                   variant="outline-gold"
-                  href="https://github.com/Deekyare/ahorcado" target="_blank"
+                  href="https://github.com/SilviaGiardini/ahorcado" target="_blank" rel="noopener noreferrer"
                   className="ms-3"
                 >
                   Código

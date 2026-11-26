@@ -12,31 +12,31 @@ function Navbar() {
           className="text-white"
           style={{ fontSize: "1.5rem" }}
         >
-          <img src={logo} className="logo" alt="logo"></img>Porfolio
+          <img src={logo} className="logo" alt="Logo de Silvia Giardini" />
+          Portfolio
         </BootstrapNavbar.Brand>
         <BootstrapNavbar.Toggle aria-controls="responsive-navbar-nav" />
         <BootstrapNavbar.Collapse id="responsive-navbar-nav">
-          <Nav className="me-auto"> {/* Puedes usar me-auto para alinear a la izquierda */}
-            <Nav.Link
-              href="#about"
-              className=" mx-3"
-              style={{ fontSize: "1rem" }}
-            >
-              Sobre mi
+          <Nav className="me-auto">
+            <Nav.Link href="#about" className="mx-3" style={{ fontSize: "1rem" }}>
+              Sobre mí
+            </Nav.Link>
+            <Nav.Link href="#skills" className="mx-3" style={{ fontSize: "1rem" }}>
+              Habilidades
             </Nav.Link>
             <Nav.Link
               href="#portfolio"
-              className=" mx-3"
+              className="mx-3"
               style={{ fontSize: "1rem" }}
             >
               Proyectos
             </Nav.Link>
             <Nav.Link
               href="#contact"
-              className=" mx-3"
+              className="mx-3"
               style={{ fontSize: "1rem" }}
             >
-              Contacteme
+              Contactame
             </Nav.Link>
           </Nav>
         </BootstrapNavbar.Collapse>

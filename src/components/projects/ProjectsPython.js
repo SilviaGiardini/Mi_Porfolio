@@ -40,7 +40,7 @@ function ProjectsPython() {
 
                   <Button
                     variant="outline-gold"
-                    href="https://github.com/Deekyare/python_pandas_conversor_medidas" target="_blank"
+                    href="https://github.com/SilviaGiardini/python_pandas_conversor_medidas" target="_blank" rel="noopener noreferrer"
                     className="ms-3 "
                   >
                     Código
@@ -52,7 +52,7 @@ function ProjectsPython() {
 
                   <Button
                     variant="outline-gold"
-                    href="https://github.com/Deekyare/python-juego-adivinanza" target="_blank"
+                    href="https://github.com/SilviaGiardini/python-juego-adivinanza" target="_blank" rel="noopener noreferrer"
                     className="ms-3"
                   >
                     Código
@@ -64,7 +64,7 @@ function ProjectsPython() {
 
                   <Button
                     variant="outline-gold"
-                    href="https://github.com/Deekyare/python_juego_ahorcado" target="_blank"
+                    href="https://github.com/SilviaGiardini/python_juego_ahorcado" target="_blank" rel="noopener noreferrer"
                     className="ms-3"
                   >
                     Código
@@ -78,7 +78,7 @@ function ProjectsPython() {
 
                   <Button
                     variant="outline-gold"
-                    href="https://github.com/Deekyare/python-agenda-contactos" target="_blank"
+                    href="https://github.com/SilviaGiardini/python-agenda-contactos" target="_blank" rel="noopener noreferrer"
                     className="ms-3"
                   >
                     Código
@@ -92,7 +92,7 @@ function ProjectsPython() {
 
                   <Button
                     variant="outline-gold"
-                    href="https://github.com/Deekyare/python_fastAPI_APIREST" target="_blank"
+                    href="https://github.com/SilviaGiardini/python_fastAPI_APIREST" target="_blank" rel="noopener noreferrer"
                     className="ms-3"
                   >
                     Código

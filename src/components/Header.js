@@ -1,26 +1,31 @@
 import React from "react";
-import { Button } from "react-bootstrap";
-import { Container } from "react-bootstrap";
+import { Button, Container } from "react-bootstrap";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faLinkedin, faWhatsapp } from "@fortawesome/free-brands-svg-icons";
+import { faGithub, faLinkedin } from "@fortawesome/free-brands-svg-icons";
 import "../components/Header.css";
 
 function Header() {
   return (
-    <section id="Header" className="sectionHeader py-5">
+    <section id="home" className="sectionHeader py-5">
       <Container className="containerHeader mt-5 d-flex justify-content-center align-items-center">
-        <div className="social-icons d-flex  align-items-start gap-3 m-5">
+        <div className="social-icons d-flex align-items-start gap-3 m-5">
           <a
-            href="https://www.linkedin.com/in/silviagiardini" target="_blank" rel="noopener noreferrer"
+            href="https://www.linkedin.com/in/silviagiardini"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-white"
+            aria-label="LinkedIn de Silvia Giardini"
           >
-            <FontAwesomeIcon icon={faLinkedin} size="lg" />
+            <FontAwesomeIcon icon={faLinkedin} size="lg" aria-hidden="true" />
           </a>
           <a
-            href="https://www.linkedin.com/in/silviagiardini" target="_blank" rel="noopener noreferrer"
+            href="https://github.com/SilviaGiardini"
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-white"
+            aria-label="GitHub de Silvia Giardini"
           >
-            <FontAwesomeIcon icon={faWhatsapp} size="lg" />
+            <FontAwesomeIcon icon={faGithub} size="lg" aria-hidden="true" />
           </a>
         </div>
 
