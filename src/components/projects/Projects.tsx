@@ -39,7 +39,7 @@ function Projects() {
 
           <div className="more-projects">
             <div className="more-projects__header">
-              <h3 className="more-projects__title">Más proyectos</h3>
+              <h3 className="more-projects__title">Python y Node</h3>
               <div
                 className="more-projects__filters"
                 role="group"
